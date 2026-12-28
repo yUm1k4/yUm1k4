@@ -1,50 +1,31 @@
-<h2> Hi, I'm @yUm1k4 or u can call me Zain!</h2>
+# Zainudin Abdullah (`@yUm1k4`)
 
-<p><em>Web Developer at <a href="https://www.sevima.com/">PT. Sentra Vidya Utama (SEVIMA)</a><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
-</em></p>
+Full-Stack Software Engineer based in Indonesia with 5+ years of production experience shipping web platforms, backend APIs, relational databases, and Linux infrastructure. Independently, I also build privacy-first Android applications under **Yumika Software**.
 
-[![Linkedin: yUm1k4](https://img.shields.io/badge/-yum1k4-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/yum1k4/)](https://www.linkedin.com/in/yum1k4/)
-[![GitHub yUm1k4](https://img.shields.io/github/followers/yum1k4?label=follow&style=social)](https://github.com/yUm1k4)
-[![Twitter yUm1k4](https://img.shields.io/twitter/follow/yUm1k4?style=social)](https://twitter.com/yUm1k4)
-[![GitLab yUm1k4](https://img.shields.io/badge/GitLab-yUm1k4-blue)](https://gitlab.com/yUm1k4)
+Previously Web Developer at **PT. Sentra Vidya Utama (SEVIMA)** (`2021` to `2025`), maintaining academic systems used by more than 700 universities nationwide. B.Sc. in Information Systems from BINUS University Online Learning (`2021` to `2025`, GPA `3.78`).
 
+## Current Work (`2025` to Present)
 
-I'm a Web Developer. Detail-oriented, data, and organized 'Web Developer' with 3+ years of experience in designing and developing dynamic web application/software. Capable of understanding client requirements and translating them into code to add new features or modifications for existing products. Ability to work with the team, and have excellent problem-solving, and interpersonal skills.
+- **Freelance Web & Backend Systems:** End-to-end web applications, REST APIs, data modeling, and containerized Linux deployments (Docker, Nginx, Apache, Redis, CI/CD) for freelance clients and independent builds.
+- **Yumika Software (Indie Apps):** Privacy-focused Android utilities shipped with zero ads and zero tracker SDKs.
 
+## Yumika Software Products
 
-- 💬 Ask me about anything, I am happy to help;
-- 📫 How to reach me: [@zaiabdullah_91](https://instagram.com/zaiabdullah_91);
-- 📝 My [Portfolio](https://yum1k4.github.io/);
-<br />
+| Product | Description | Links |
+| :--- | :--- | :--- |
+| **DompetKu: Catatan Keuangan** | Offline-first personal finance app for Android (Flutter, local SQLite, budgets, savings goals, on-device ML Kit OCR, zero ads, zero trackers) | [Landing Page](https://yum1k4.github.io/dompetku/) · [Privacy Policy](https://yum1k4.github.io/dompetku-privacy.html) |
+| **CamEdit: PDF Scanner & OCR** | Lightweight offline Android document scanner and PDF utility with on-device ML Kit text recognition | [Privacy Policy](https://yum1k4.github.io/camedit-privacy.html) |
 
-## 🔧 Technologies & Tools
+## Core Stack
 
-<code><img alt="Visual Studio Code" width="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png"/></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/5c058a388828bb5fde0bcafd4bc867b5bb3f26f3/topics/css/css.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/php/php.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/laravel/laravel.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/bootstrap/bootstrap.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongodb/mongodb.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png"></code>
-<br />
-<br />
+- **Web & Backend:** PHP, Laravel, Livewire, CodeIgniter, TypeScript, JavaScript, React, Node.js, Python, FastAPI
+- **Data, DevOps & Systems:** PostgreSQL, MySQL, Redis, Docker, Nginx, Apache, GitHub Actions, GitLab CI, Git, Linux Server Administration
+- **Mobile:** Flutter, Dart, Android, SQLite
 
-## &#x1f4c8; GitHub Stats
+## Links
 
-<a href="https://github.com/yUm1k4">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yUm1k4&hide=java,html,tex&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21&langs_count=3" />
-</a>
-<a href="https://github.com/yUm1k4">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=yUm1k4&show_icons=true&line_height=27&count_private=true&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21" alt="yUm1k4's GitHub Stats" />
-</a>
-
-<!-- - 👋 Hi, I’m @yUm1k4 or u can call me Zain
-- 👀 I’m interested in Programming
-- 🌱 I’m currently learning Web Developer
-- 📫 How to reach me at https://yum1k4.github.io/
- -->
+- **Portfolio:** [yum1k4.github.io](https://yum1k4.github.io/)
+- **Full CV:** [yum1k4.github.io/zain-cv](https://yum1k4.github.io/zain-cv/)
+- **LinkedIn:** [linkedin.com/in/yUm1k4](https://www.linkedin.com/in/yUm1k4/)
+- **Instagram:** [@zaiabdullah_91](https://instagram.com/zaiabdullah_91)
+- **Email:** [yumikasoftware@gmail.com](mailto:yumikasoftware@gmail.com)
