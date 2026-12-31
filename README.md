@@ -1,6 +1,6 @@
 # Zainudin Abdullah (`@yUm1k4`)
 
-Full-Stack Software Engineer based in Indonesia with 5+ years of production experience shipping web platforms, backend APIs, relational databases, and Linux infrastructure. Independently, I also build privacy-first Android applications under **Yumika Software**.
+Full-Stack Software Engineer based in Indonesia with 5+ years of production experience shipping web platforms, backend APIs, relational databases, and Linux infrastructure. Independently, I also build privacy-first Android applications under [**Yumika Software**](https://yumikasoftware.com).
 
 Previously Web Developer at **PT. Sentra Vidya Utama (SEVIMA)** (`2021` to `2025`), maintaining academic systems used by more than 700 universities nationwide. B.Sc. in Information Systems from BINUS University Online Learning (`2021` to `2025`, GPA `3.78`).
 
@@ -13,8 +13,8 @@ Previously Web Developer at **PT. Sentra Vidya Utama (SEVIMA)** (`2021` to `2025
 
 | Product | Description | Links |
 | :--- | :--- | :--- |
-| **DompetKu: Catatan Keuangan** | Offline-first personal finance app for Android (Flutter, local SQLite, budgets, savings goals, on-device ML Kit OCR, zero ads, zero trackers) | [Landing Page](https://yum1k4.github.io/dompetku/) · [Privacy Policy](https://yum1k4.github.io/dompetku-privacy.html) |
-| **CamEdit: PDF Scanner & OCR** | Lightweight offline Android document scanner and PDF utility with on-device ML Kit text recognition | [Privacy Policy](https://yum1k4.github.io/camedit-privacy.html) |
+| **DompetKu: Catatan Keuangan** | Offline-first personal finance app for Android (Flutter, local SQLite, budgets, savings goals, on-device ML Kit OCR, zero ads, zero trackers) | [Landing Page](https://yumikasoftware.com/dompetku/) · [Privacy Policy](https://yumikasoftware.com/dompetku/privacy/) |
+| **CamEdit: PDF Scanner & OCR** | Lightweight offline Android document scanner and PDF utility with on-device ML Kit text recognition | [Privacy Policy](https://yumikasoftware.com/camedit/privacy/) |
 
 ## Core Stack
 
@@ -24,8 +24,9 @@ Previously Web Developer at **PT. Sentra Vidya Utama (SEVIMA)** (`2021` to `2025
 
 ## Links
 
-- **Portfolio:** [yum1k4.github.io](https://yum1k4.github.io/)
-- **Full CV:** [yum1k4.github.io/zain-cv](https://yum1k4.github.io/zain-cv/)
-- **LinkedIn:** [linkedin.com/in/yUm1k4](https://www.linkedin.com/in/yUm1k4/)
+- **Studio Website:** [yumikasoftware.com](https://yumikasoftware.com)
+- **Portfolio:** [zain.yumikasoftware.com](https://zain.yumikasoftware.com)
+- **Full CV:** [zain.yumikasoftware.com/cv](https://zain.yumikasoftware.com/cv/)
+- **LinkedIn:** [linkedin.com/in/yum1k4](https://www.linkedin.com/in/yum1k4/)
 - **Instagram:** [@zaiabdullah_91](https://instagram.com/zaiabdullah_91)
-- **Email:** [yumikasoftware@gmail.com](mailto:yumikasoftware@gmail.com)
+- **Email:** [zain@yumikasoftware.com](mailto:zain@yumikasoftware.com) · [support@yumikasoftware.com](mailto:support@yumikasoftware.com)
