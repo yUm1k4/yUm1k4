@@ -15,6 +15,7 @@ Previously Web Developer at **PT. Sentra Vidya Utama (SEVIMA)** (`2021` to `2025
 | :--- | :--- | :--- |
 | **DompetKu: Catatan Keuangan** | Offline-first personal finance app for Android (Flutter, local SQLite, budgets, savings goals, on-device ML Kit OCR, zero ads, zero trackers) | [Landing Page](https://yumikasoftware.com/dompetku/) · [Privacy Policy](https://yumikasoftware.com/dompetku/privacy/) |
 | **CamEdit: PDF Scanner & OCR** | Lightweight offline Android document scanner and PDF utility with on-device ML Kit text recognition | [Privacy Policy](https://yumikasoftware.com/camedit/privacy/) |
+| **Motofolio: Car, Moto & EV Service Book** | Pre-launch offline-first vehicle service book, fuel/EV charging log, tax reminder, and resale PDF passport with zero ads and zero background GPS | [Preview](https://yumikasoftware.com/motofolio/) · [Privacy Policy](https://yumikasoftware.com/motofolio/privacy/) |
 
 ## Core Stack
 
